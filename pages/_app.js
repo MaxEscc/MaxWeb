@@ -1,27 +1,7 @@
 import '../styles/globals.css';
-
-//components 
-import Layout  from '../components/Layout';
-import Transition  from '../components/Transition';
-
-//router
-import { useRouter } from 'next/router';
-
-//framer motion 
-import { AnimatePresence, motion } from 'framer-motion';
-
-function MyApp({ Component, pageProps }) {
-  const router = useRouter();
-  return (
-  <Layout>
-    <AnimatePresence mode='wait' initial={false}>
-      <motion.div key={router.route} className='h-full'>
-    <Transition/>
-  <Component {...pageProps} />
-  </motion.div>
-  </AnimatePresence>
-  </Layout>
-  ); 
-}
-
-export default MyApp;
+import Layout from '../components/Layout';
+import { MotionConfig } from 'framer-motion';
+import '@fortawesome/fontawesome-svg-core/styles.css';
+import { config } from '@fortawesome/fontawesome-svg-core';
+config.autoAddCss = false;
+export default function MyApp({ Component, pageProps }) { return <MotionConfig reducedMotion="user"><Layout><Component {...pageProps} /></Layout></MotionConfig>; }

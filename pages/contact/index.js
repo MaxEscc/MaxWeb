@@ -12,39 +12,39 @@ const Contact = () => {
     {
       name: 'LinkedIn',
       icon: faLinkedin,
-      url: 'https://www.linkedin.com/in/tu-perfil',
+      url: 'https://www.linkedin.com/in/max-escalante-1588561a9/',
       color: '#0066c8',
       hoverColor: '#0056a8'
     },
     {
       name: 'WhatsApp',
       icon: faWhatsapp,
-      url: 'https://wa.me/+1234567890',
+      url: 'https://wa.me/6421059322',
       color: '#36bb22',
       hoverColor: '#2da01c'
     },
     {
       name: 'GitHub',
       icon: faGithub,
-      url: 'https://github.com/tu-usuario',
+      url: 'https://github.com/MaxEscc',
       color: '#ffffff',
       hoverColor: '#f0f0f0'
     },
     {
       name: 'Email',
       icon: faSquareEnvelope,
-      url: 'mailto:tu-email@ejemplo.com',
+      url: 'mailto:jessusescalante@gmail.com',
       color: '#c03929',
       hoverColor: '#a93226'
     }
   ];
 
   return (
-    <div className="h-full bg-primary/30 py-32 text-center xl:text-left">
+    <div className="contact-section text-center">
       <div className="container mx-auto">
         <motion.div
           variants={fadeIn('up', 0.3)}
-          initial='hidden'
+          initial={false}
           animate='show'
           exit='hidden'
           className="flex flex-col items-center justify-center min-h-[60vh]"
@@ -67,7 +67,7 @@ const Contact = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 variants={fadeIn('up', 0.3 + index * 0.1)}
-                initial="hidden"
+                initial={false}
                 animate="show"
                 exit="hidden"
                 whileHover={{ 
@@ -76,7 +76,7 @@ const Contact = () => {
                   transition: { duration: 0.3 }
                 }}
                 whileTap={{ scale: 0.95 }}
-                className="group relative pb-8"
+                className="group relative pb-8 mb-8"
               >
                 <div
                   className="w-28 h-28 sm:w-32 sm:h-32 md:w-36 md:h-36 rounded-full flex items-center justify-center 
@@ -125,7 +125,7 @@ const Contact = () => {
 
                 {/* Nombre del social */}
                 <div className="absolute -bottom-12 left-1/2 transform -translate-x-1/2 
-                  opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  opacity-100 transition-opacity duration-300">
                   <span className="text-white/80 text-sm font-medium whitespace-nowrap">
                     {social.name}
                   </span>
@@ -137,7 +137,7 @@ const Contact = () => {
           {/* Información adicional */}
           <motion.div
             variants={fadeIn('up', 0.6)}
-            initial="hidden"
+            initial={false}
             animate="show"
             exit="hidden"
             className="mt-16 text-center"
@@ -146,7 +146,7 @@ const Contact = () => {
               También puedes contactarme directamente por email
             </p>
             <a
-              href="mailto:tu-email@ejemplo.com"
+              href="mailto:jessusescalante@gmail.com"
               className="inline-flex items-center gap-2 bg-accent/20 hover:bg-accent/30 
               text-accent px-6 py-3 rounded-lg transition-all duration-300 
               border border-accent/30 hover:border-accent/50"
